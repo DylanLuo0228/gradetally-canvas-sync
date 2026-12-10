@@ -10,3 +10,4 @@ A lightweight, 100% browser-local userscript and bookmarklet that adds a quick-s
 ## Quick Install
 - **Userscript (Tampermonkey / Violentmonkey)**: [Install from Greasy Fork](https://greasyfork.org/en/scripts/609877-gradetally-canvas-grade-sync)
 - **Official Web Calculators**: [https://gradetally.com](https://gradetally.com)
+- **Microsoft Edge Extension**: [Install from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/gradetally-canvas-sync/hdjbfidndkmciknkebipjihdeildbmeb)
